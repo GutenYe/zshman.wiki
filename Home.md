@@ -1,1 +1,2 @@
-Welcome to the zcm wiki!
+
+* [[Theme Development Guide]] 
