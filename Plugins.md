@@ -3,6 +3,7 @@ Plugins
 
 > [Wiki](Home) ▸ **Plugins**
 
+```
 archlinux
 	yaourt
 debain
@@ -42,3 +43,4 @@ perl
 rails
 	zeus
 symfony2
+```

@@ -28,4 +28,4 @@ foo.zsh
 
 	alias foo="ls -l"
 
-Put more introduction documentation into [[Plugins|wiki: Plugins]].
+Put more introduction documentation into [[Wiki: Plugins|Plugins]]
