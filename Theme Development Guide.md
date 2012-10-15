@@ -5,24 +5,12 @@ Theme Development Guide
 
 man page 'zshmisc' at 'EXPANSION OF PROMPT SEQUENCES' section
 
-this example's source code https://github.com/zcm/theme-default
+this example's [source code](https://github.com/GutenYe/zcm/tree/master/_zsh/themes/default)
 
 Overview
 --------
 
 create a theme
-
-	$ zcm new -t foo
-
-specification file
-
-	_.name = "GutenYe/foo"
-	_.description = "a foo theme"
-	_.homepage = "https://github.com/GuetnYe/zcm-theme-foo"
-	_.snapshot = "url/to/snapshot"  # you must provide a snapshot url.
-
-	
-the theme file structure
 
 	foo/
 	  foo.theme.zsh
@@ -32,7 +20,7 @@ the theme file structure
 
 \# file foo.theme.zsh
 
-	# prompt is /home/guten ❯ 
+	# prompt is /home/user ❯ 
 	local line cwd helper sep root normal
 
 	line='$cwd$helper $sep '  # need single-quote.
@@ -79,7 +67,7 @@ How it works
 use a variable name. clean and have semantic names.
 
 	line='$cwd $sep' 
-	line='${cwd} guten $sep'
+	line='${cwd} user $sep'
 
 you can add color to each variable name in themerc.
 

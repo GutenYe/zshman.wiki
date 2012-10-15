@@ -1,9 +1,8 @@
 
-* [[Theme Development Guide]] 
+- [[Plugins]]
 
+Development Documentation
+=========================
 
-- [[Install]]: Install saber.
-- [[Seedbox Setup]]: Some documentations to setup in seedbox. 
-
-- [[Tools]]: A list of tools for Bittorrent and it's websites.
-- [[Architecture]]: Dig into saber.
+- [[Plugin Development Guide]]
+- [[Theme Development Guide]] 
