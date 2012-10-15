@@ -3,6 +3,7 @@ Plugin Development Guide
 
 > [Wiki](Home) ▸ **Plugin Development Guide**
 
+Follow [[Coding Style Guide]].
 
 ### Layouts
 
