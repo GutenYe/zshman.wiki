@@ -1,6 +1,8 @@
 Theme Development Guide
 =======================
 
+> [Wiki](Home) ▸ **Theme Development Guide**
+
 man page 'zshmisc' at 'EXPANSION OF PROMPT SEQUENCES' section
 
 this example's source code https://github.com/zcm/theme-default
